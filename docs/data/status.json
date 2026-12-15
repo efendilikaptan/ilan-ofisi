@@ -1,0 +1,18 @@
+{
+ "lastRun": "2026-12-15T14:30:49+00:00",
+ "feeds": [
+  {
+   "name": "Ücretli Files - Pack - Kurulum",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "Metin2 PvP Soru-Cevap",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  }
+ ],
+ "newCount": 0,
+ "scanned": 0,
+ "note": "Turkmmo RSS okunamadı (site engellemiş olabilir)."
+}
