@@ -1,0 +1,36 @@
+name: İlan taraması
+
+on:
+  schedule:
+    - cron: "13 */3 * * *"   # 3 saatte bir (UTC 00:13, 03:13 ... = TR 03:13, 06:13 ...)
+  workflow_dispatch: {}      # Actions sekmesinden elle "Run workflow" ile de çalışır
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tara
+  cancel-in-progress: false
+
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tara ve bildir
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_SERVER: ${{ vars.NTFY_SERVER }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python tara.py
+      - name: Sonuçları kaydet
+        run: |
+          git config user.name "ilan-ofisi-bot"
+          git config user.email "ilan-ofisi-bot@users.noreply.github.com"
+          git add docs/data seen.json
+          git diff --cached --quiet || git commit -m "Tarama $(date -u +%Y-%m-%dT%H:%M)"
+          git push
