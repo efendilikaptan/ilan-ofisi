@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Çınar Sokağı İlan Ofisi</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#070b12;--glass:rgba(13,19,30,.86);--g2:rgba(255,255,255,.045);--line:rgba(255,255,255,.09);--fg:#e9eef6;--mute:#8f9bb0;--acc:#6d8dff;--ok:#3fd18b;--warn:#f2b04c;--idle:#5d687c;--head:'Space Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+button{font:600 14px/1 Inter,sans-serif;color:var(--fg);background:var(--g2);border:1px solid var(--line);border-radius:10px;padding:0 14px;min-height:44px;cursor:pointer}
+button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(63,209,139,.6)}70%{box-shadow:0 0 0 8px rgba(63,209,139,0)}100%{box-shadow:0 0 0 0 rgba(63,209,139,0)}}
+@keyframes bob{50%{transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.scene{position:relative;height:clamp(270px,51vw,460px);background:linear-gradient(#0d1527,#121c30 calc(100% - 34.8%),#1b2740 calc(100% - 34.8%),#0c1322);overflow:hidden;border-bottom:1px solid var(--line)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.top{position:absolute;left:16px;right:16px;top:14px;display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.brand{display:flex;gap:10px;align-items:center;background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:8px 12px;backdrop-filter:blur(10px)}
+.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#3fa35f,#2a6e44);display:grid;place-items:center;font:700 15px/1 var(--head);color:#eafff1}
+.brand h1{margin:0;font:700 16px/1.2 var(--head)}
+.brand p{margin:0;color:var(--mute);font-size:12px}
+.live{display:inline-flex;align-items:center;gap:7px;background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:8px 12px;font:600 12.5px/1 Inter;color:var(--mute)}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--idle)}
+.live.on{color:var(--ok)}.live.on i{background:var(--ok);animation:pulse 1.6s infinite}
+.bob{animation:bob 2.4s ease-in-out infinite}
+.ag rect{fill:rgba(10,15,25,.92);stroke:rgba(255,255,255,.14)}
+.ag text{fill:#e9eef6;font:600 15px Inter,sans-serif}
+.ag .s{fill:#8f9bb0;font-weight:500;font-size:13px}
+.ag circle{fill:#5d687c}
+.ag.work circle{fill:#3fd18b;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.35}}
+</style>
+<section class="scene" aria-label="Ofis sahnesi: üç ajan masasında">
+  <svg viewBox="0 0 900 460" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <defs>
+      <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2740"/><stop offset="1" stop-color="#0c1322"/></linearGradient>
+      <linearGradient id="wl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121c30"/><stop offset="1" stop-color="#18243b"/></linearGradient>
+      <radialGradient id="lamp" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#ffe7b0" stop-opacity=".14"/><stop offset="1" stop-color="#ffe7b0" stop-opacity="0"/></radialGradient>
+      <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fa0ff"/><stop offset="1" stop-color="#3a55c9"/></linearGradient>
+    </defs>
+    <rect width="900" height="300" fill="url(#wl)"/>
+    <rect y="300" width="900" height="160" fill="url(#fl)"/>
+    <path d="M0 300H900" stroke="#2a3a5a" stroke-width="2"/>
+    <!-- pencereler -->
+    <g fill="#0b1426" stroke="#2a3a5a" stroke-width="3">
+      <rect x="70" y="60" width="170" height="150" rx="6"/><rect x="365" y="60" width="170" height="150" rx="6"/><rect x="660" y="60" width="170" height="150" rx="6"/>
+    </g>
+    <g fill="#ffd88a" opacity=".8">
+      <rect x="95" y="150" width="8" height="12"/><rect x="120" y="130" width="8" height="12"/><rect x="200" y="160" width="8" height="12"/><rect x="400" y="140" width="8" height="12"/><rect x="470" y="120" width="8" height="12"/><rect x="700" y="150" width="8" height="12"/><rect x="760" y="130" width="8" height="12"/><rect x="800" y="165" width="8" height="12"/>
+    </g>
+    <g fill="#1a2742"><rect x="85" y="140" width="50" height="70"/><rect x="150" y="110" width="40" height="100"/><rect x="380" y="125" width="60" height="85"/><rect x="455" y="100" width="45" height="110"/><rect x="680" y="135" width="55" height="75"/><rect x="745" y="115" width="60" height="95"/></g>
+    <circle cx="215" cy="90" r="14" fill="#fff4d6" opacity=".9"/>
+    <!-- tabela -->
+    <rect x="345" y="18" width="210" height="34" rx="8" fill="#0e1628" stroke="#3fa35f" stroke-width="2"/>
+    <text x="450" y="41" text-anchor="middle" fill="#9fe6b8" font-family="Space Grotesk" font-weight="700" font-size="15">METİN2 İŞ MASASI</text>
+    <!-- masa şablonu: x merkezleri 160 450 740 -->
+    <g id="desks">
+      <g transform="translate(160 0)">
+        <ellipse cx="0" cy="300" rx="130" ry="60" fill="url(#lamp)"/>
+        <rect x="-95" y="350" width="190" height="16" rx="4" fill="#5b4632"/><rect x="-85" y="366" width="10" height="60" fill="#3d2f22"/><rect x="75" y="366" width="10" height="60" fill="#3d2f22"/>
+        <rect x="-45" y="300" width="90" height="56" rx="5" fill="#1d2433"/><rect x="-40" y="305" width="80" height="44" rx="3" fill="url(#scr)"/>
+        <g fill="#cfe0ff" opacity=".85"><rect x="-32" y="312" width="50" height="4"/><rect x="-32" y="321" width="36" height="4"/><rect x="-32" y="330" width="58" height="4"/><rect x="-32" y="339" width="28" height="4"/></g>
+        <g class="bob"><circle cx="-62" cy="318" r="15" fill="#f1c7a1"/><path d="M-77 312q15-22 30 0z" fill="#2b2b2b"/><rect x="-80" y="333" width="36" height="22" rx="10" fill="#6d8dff"/></g>
+        <circle cx="70" cy="341" r="8" fill="#e9eef6"/><rect x="64" y="341" width="12" height="9" fill="#e9eef6"/>
+      </g>
+      <g transform="translate(450 0)">
+        <ellipse cx="0" cy="300" rx="130" ry="60" fill="url(#lamp)"/>
+        <rect x="-95" y="350" width="190" height="16" rx="4" fill="#5b4632"/><rect x="-85" y="366" width="10" height="60" fill="#3d2f22"/><rect x="75" y="366" width="10" height="60" fill="#3d2f22"/>
+        <rect x="-45" y="300" width="90" height="56" rx="5" fill="#1d2433"/><rect x="-40" y="305" width="80" height="44" rx="3" fill="#f3efe3"/>
+        <g stroke="#556" stroke-width="3" stroke-linecap="round"><path d="M-30 315h45M-30 325h55M-30 335h30"/></g>
+        <g class="bob" style="animation-delay:.6s"><circle cx="62" cy="318" r="15" fill="#c98f62"/><path d="M47 314q15-24 30 0z" fill="#5a3320"/><rect x="44" y="333" width="36" height="22" rx="10" fill="#f2b04c"/></g>
+        <rect x="-80" y="336" width="22" height="14" rx="2" fill="#e9eef6"/><path d="M-76 334l14-8" stroke="#f2b04c" stroke-width="3"/>
+      </g>
+      <g transform="translate(740 0)">
+        <ellipse cx="0" cy="300" rx="130" ry="60" fill="url(#lamp)"/>
+        <rect x="-95" y="350" width="190" height="16" rx="4" fill="#5b4632"/><rect x="-85" y="366" width="10" height="60" fill="#3d2f22"/><rect x="75" y="366" width="10" height="60" fill="#3d2f22"/>
+        <rect x="-45" y="300" width="90" height="56" rx="5" fill="#1d2433"/><rect x="-40" y="305" width="80" height="44" rx="3" fill="#163a2a"/>
+        <path d="M-20 322l20 12 20-12M-20 322h40v20h-40z" fill="none" stroke="#3fd18b" stroke-width="3" stroke-linejoin="round"/>
+        <g class="bob" style="animation-delay:1.2s"><circle cx="-62" cy="318" r="15" fill="#e8b48c"/><path d="M-77 313q15-26 30 0z" fill="#b8452f"/><rect x="-80" y="333" width="36" height="22" rx="10" fill="#3fd18b"/></g>
+        <rect x="50" y="330" width="30" height="20" rx="3" fill="#c79a5b"/><rect x="50" y="330" width="30" height="6" fill="#a87d45"/>
+      </g>
+    </g>
+    <g class="ag" id="t0" transform="translate(160 262)"><rect x="-92" y="-22" width="184" height="44" rx="22"/><circle cx="-72" cy="-5" r="6"/><text x="-60" y="0">Gözcü</text><text class="s" x="-60" y="16">Turkmmo'yu tarar</text></g>
+    <g class="ag" id="t1" transform="translate(450 262)"><rect x="-92" y="-22" width="184" height="44" rx="22"/><circle cx="-72" cy="-5" r="6"/><text x="-60" y="0">Kalem</text><text class="s" x="-60" y="16">Taslak yazar</text></g>
+    <g class="ag" id="t2" transform="translate(740 262)"><rect x="-92" y="-22" width="184" height="44" rx="22"/><circle cx="-72" cy="-5" r="6"/><text x="-60" y="0">Postacı</text><text class="s" x="-60" y="16">ntfy'ye yollar</text></g>
+    <!-- bitki -->
+    <g transform="translate(305 330)"><rect x="-12" y="40" width="24" height="26" rx="3" fill="#7a4b2e"/><path d="M0 42c-20-30-10-48 0-60 10 12 20 30 0 60z" fill="#2f8f5b"/><path d="M0 42c-28-14-30-34-24-42 12 6 22 20 24 42z" fill="#3fa35f"/></g>
+    <g transform="translate(595 330)"><rect x="-12" y="40" width="24" height="26" rx="3" fill="#7a4b2e"/><path d="M0 42c-20-30-10-48 0-60 10 12 20 30 0 60z" fill="#2f8f5b"/><path d="M0 42c28-14 30-34 24-42-12 6-22 20-24 42z" fill="#3fa35f"/></g>
+  </svg>
+  <div class="top">
+    <div class="brand"><div class="logo" aria-hidden="true">ÇS</div><div><h1>Çınar Sokağı İlan Ofisi</h1><p>Metin2 ücretli iş avcıları</p></div></div>
+    <span class="live" id="live"><i></i><span id="liveT">Bağlanıyor</span></span>
+  </div>
+</section>
+
+<style>
+main{max-width:1240px;margin:0 auto;padding:16px;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){main{grid-template-columns:300px minmax(0,1fr)}}
+.panel{background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:14px}
+h2{margin:0 0 10px;font:700 13px/1.2 var(--head);color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.stat{background:var(--g2);border:1px solid var(--line);border-radius:12px;padding:10px}
+.stat .k{font-size:12px;color:var(--mute)}
+.stat .v{font:700 24px/1.15 var(--head);font-variant-numeric:tabular-nums}
+.stat .v.sm{font-size:15px;padding-top:6px}
+.v.hot{color:var(--warn)}
+.feeds{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;font-size:13px}
+.feeds li{display:flex;justify-content:space-between;gap:8px}
+.feeds b{color:var(--ok);font-weight:600}.feeds b.no{color:#ff7a7a}
+.note{margin-top:10px;font-size:13px;color:var(--warn)}
+aside{display:grid;gap:16px;align-content:start}
+.log{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:13px}
+.log li{display:grid;grid-template-columns:3px minmax(0,1fr);gap:9px}
+.log li::before{content:"";border-radius:2px;background:var(--c,var(--acc))}
+.log .w{color:var(--mute);font-size:12px}
+</style>
+<main>
+<aside>
+  <div class="panel">
+    <h2>Ofis durumu</h2>
+    <div class="stats">
+      <div class="stat"><div class="k">Bekleyen iş</div><div class="v hot" id="sNew">–</div></div>
+      <div class="stat"><div class="k">Bugün bulunan</div><div class="v" id="sToday">–</div></div>
+      <div class="stat"><div class="k">Son tarama</div><div class="v sm" id="sLast">–</div></div>
+      <div class="stat"><div class="k">Sonraki</div><div class="v sm" id="sNext">–</div></div>
+    </div>
+    <ul class="feeds" id="feeds"></ul>
+    <div class="note" id="note" hidden></div>
+  </div>
+  <div class="panel">
+    <h2>Son hareketler</h2>
+    <ul class="log" id="log"><li><div class="w">Yükleniyor…</div></li></ul>
+  </div>
+</aside>
+
+<style>
+.tabs{display:flex;gap:8px;overflow-x:auto;margin-bottom:12px}
+.tabs button{flex:none;border-radius:999px}
+.tabs button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.list{display:grid;gap:12px}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:14px}
+.card.done{opacity:.55}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12.5px;color:var(--mute)}
+.chip{background:rgba(109,141,255,.18);color:#b9c8ff;border-radius:999px;padding:2px 9px;font-weight:600}
+.card h3{margin:8px 0 4px;font:600 17px/1.3 Inter}
+.card h3 a{color:var(--fg);text-decoration:none}
+.job{margin:0;color:#cfd6e3;font-size:14.5px}
+.bud{margin:6px 0 0;color:var(--warn);font-weight:600;font-size:14px}
+.draft{margin-top:10px;background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:12px;padding:10px 12px;white-space:pre-wrap;font-size:14.5px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.acts a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);color:var(--fg);text-decoration:none;font-weight:600;font-size:14px}
+.empty{color:var(--mute);text-align:center;padding:40px 16px;border:1px dashed var(--line);border-radius:16px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+</style>
+<section>
+  <nav class="tabs" id="tabs">
+    <button data-f="yeni" aria-pressed="true">Bekleyen</button>
+    <button data-f="gonderildi" aria-pressed="false">Gönderildi</button>
+    <button data-f="atlandi" aria-pressed="false">Atlandı</button>
+    <button data-f="hepsi" aria-pressed="false">Hepsi</button>
+  </nav>
+  <div class="list" id="list"><p class="empty">Yükleniyor…</p></div>
+</section>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(u||'')?u:'#';
+const KEY='ilan-ofisi-durum';
+let marks={},leads=[],status=null,filter='yeni';
+try{marks=JSON.parse(localStorage.getItem(KEY)||'{}');filter=localStorage.getItem(KEY+'-f')||'yeni'}catch(e){}
+const saveMarks=()=>{try{localStorage.setItem(KEY,JSON.stringify(marks))}catch(e){}};
+const st=l=>marks[l.id]||'yeni';
+const fmt=iso=>{if(!iso)return '–';const d=new Date(iso);if(isNaN(d))return '–';const t=new Date();
+  const tm=d.toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});
+  if(d.toDateString()===t.toDateString())return 'Bugün '+tm;
+  const y=new Date(t);y.setDate(t.getDate()-1);if(d.toDateString()===y.toDateString())return 'Dün '+tm;
+  return d.toLocaleDateString('tr-TR',{day:'numeric',month:'short'})+' '+tm};
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+
+function nextRun(){
+  // Workflow 3 saatte bir, UTC saat başı 13. dakikada (00:13,03:13...) çalışır
+  const n=new Date(),d=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate(),0,13));
+  while(d<=n)d.setUTCHours(d.getUTCHours()+3);return d.toISOString();
+}
+
+function renderOffice(){
+  const last=status?.lastRun?new Date(status.lastRun):null;
+  const fresh=last&&(Date.now()-last)<3.5*3600e3;
+  $('live').classList.toggle('on',!!fresh);
+  $('liveT').textContent=fresh?'Ofis açık':last?'Uzun süredir tarama yok':'İlk tarama bekleniyor';
+  const today=new Date().toDateString();
+  $('sNew').textContent=leads.filter(l=>st(l)==='yeni').length;
+  $('sToday').textContent=leads.filter(l=>new Date(l.foundAt).toDateString()===today).length;
+  $('sLast').textContent=fmt(status?.lastRun);
+  $('sNext').textContent=fmt(nextRun());
+  $('feeds').innerHTML=(status?.feeds||[]).map(f=>`<li><span>${esc(f.name)}</span><b class="${f.ok?'':'no'}">${f.ok?esc(f.count)+' konu':'okunamadı'}</b></li>`).join('');
+  const n=$('note');if(status?.note){n.textContent=status.note;n.hidden=false}else n.hidden=true;
+  const newest=leads[0];
+  const tags=[
+    [fresh,status?`${esc(status.scanned??0)} konu taradı`:'Bekliyor'],
+    [fresh&&status?.newCount>0,status?.newCount?`${esc(status.newCount)} taslak yazdı`:'Taslak yok'],
+    [fresh&&leads.some(l=>l.notified&&l.foundAt===newest?.foundAt),newest?.notified?'Bildirim yolladı':'Sırada iş yok']];
+  tags.forEach(([w,txt],i)=>{const t=$('t'+i);t.classList.toggle('work',!!w);t.querySelector('.s').textContent=txt.replace(/&[a-z#0-9]+;/g,'')});
+  const ev=[];
+  if(status?.lastRun)ev.push({c:'var(--acc)',t:`Gözcü tarama yaptı: ${status.newCount||0} yeni iş`,w:status.lastRun});
+  leads.slice(0,6).forEach(l=>ev.push({c:'var(--warn)',t:'Yeni iş: '+l.title,w:l.foundAt}));
+  ev.sort((a,b)=>String(b.w).localeCompare(String(a.w)));
+  $('log').innerHTML=ev.length?ev.slice(0,7).map(e=>`<li style="--c:${e.c}"><div>${esc(e.t)}<div class="w">${esc(fmt(e.w))}</div></div></li>`).join(''):'<li><div class="w">Henüz hareket yok.</div></li>';
+}
+
+function renderList(){
+  for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.f===filter);
+  const rows=leads.filter(l=>filter==='hepsi'||st(l)===filter);
+  if(!rows.length){$('list').innerHTML=`<p class="empty">${filter==='yeni'?'Bekleyen iş yok. Gözcü her 3 saatte bir yeni ilanlara bakıyor.':'Bu listede iş yok.'}</p>`;return}
+  $('list').innerHTML=rows.map(l=>{const s=st(l);return `<article class="card${s!=='yeni'?' done':''}" data-id="${esc(l.id)}">
+    <div class="meta"><span class="chip">${esc(l.site)}</span><span>${esc(l.section||'')}</span><span>${esc(fmt(l.foundAt))}</span>${l.author?`<span>${esc(l.author)}</span>`:''}</div>
+    <h3><a href="${esc(safe(l.url))}" target="_blank" rel="noopener">${esc(l.title)}</a></h3>
+    <p class="job">${esc(l.job)}</p>${l.budget?`<p class="bud">Bütçe: ${esc(l.budget)}</p>`:''}
+    <div class="draft">${esc(l.draft)}</div>
+    <div class="acts"><button class="pri" data-a="copy">Taslağı kopyala</button><a href="${esc(safe(l.url))}" target="_blank" rel="noopener">Konuyu aç</a>
+    ${s==='yeni'?'<button data-a="gonderildi">Gönderdim</button><button data-a="atlandi">Atla</button>':'<button data-a="yeni">Geri al</button>'}</div></article>`}).join('');
+}
+const render=()=>{renderOffice();renderList()};
+
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;try{localStorage.setItem(KEY+'-f',filter)}catch(x){}renderList()});
+$('list').addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b)return;const card=b.closest('.card');const l=leads.find(x=>x.id===card.dataset.id);if(!l)return;
+  if(b.dataset.a==='copy'){try{await navigator.clipboard.writeText(l.draft);toast('Kopyalandı')}catch(x){const r=document.createRange();r.selectNodeContents(card.querySelector('.draft'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Metni seçtim, kopyala')}return}
+  if(b.dataset.a==='yeni')delete marks[l.id];else marks[l.id]=b.dataset.a;saveMarks();render();
+  toast(b.dataset.a==='gonderildi'?'Gönderildi':b.dataset.a==='atlandi'?'Atlandı':'Geri alındı');
+});
+
+async function load(){
+  try{
+    const q='?t='+Date.now();
+    const [a,b]=await Promise.all([fetch('data/leads.json'+q),fetch('data/status.json'+q)]);
+    leads=a.ok?await a.json():[];status=b.ok?await b.json():null;
+  }catch(e){if(!leads.length)$('list').innerHTML='<p class="empty">Veriler yüklenemedi. İlk tarama yapıldı mı?</p>'}
+  render();
+}
+render();load();setInterval(load,5*60e3);
+}
+</script>
+</body>
+</html>
